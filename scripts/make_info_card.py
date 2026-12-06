@@ -49,8 +49,8 @@ ROWS = [
     ("host",),
     ("kv", "Now", "Junior developer intern for @Accenture"),
     ("kv", "Prev", "Project manager for @opi-hydration"),
-    ("kv", "Also", "Caffeine addict, F1 enjoyer, Judoka"),
-    ("kv", "Edu", "Multiplatform App Development, UFV '2026"),
+    ("kv", "Also", "F1 enjoyer, Formula Student Software Developer"),
+    ("kv", "Edu", "Multiplatform App Development, UFV '2026", "Ecole 42 Madrid"),
     ("gap",),
     ("sec", "Stack"),
     ("kv", "Languages", "Python, Java, C, SQL, TypeScript"),
@@ -62,7 +62,7 @@ ROWS = [
     ("sec", "Highlights"),
     ("bul", "Self-hosted homelab (Docker, reverse proxy, monitoring)"),
     ("bul", "OPI: Arduino + Android Hydration tracker solution"),
-    ("bul", "In the piscine @ 42 — aiming for the cursus"),
+    ("bul", "42 Common core student at @42Madrid"),
 ]
 
 
